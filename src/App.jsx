@@ -17,7 +17,7 @@ function App() {
   return (
     <div className="landing-page">
       <header className="header">
-        <img src="/assets/logo.png" alt="Chai Culture Logo" className="logo" />
+        <img src="/assets/logo_dark.png" alt="Chai Culture Logo" className="logo" />
       </header>
 
       <main className="hero-section">
